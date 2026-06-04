@@ -26,7 +26,7 @@ The four main genes implicated—**ADRB1, NPSR1, DEC2, GRM1**—impact different
 
 #### **ADRB1 (β1-Adrenergic Receptor) Mutation[^5] [^6]**
 
-In Adrb1-A187V, alanine (A) is changed into valine (V) at position 187 of Beta-1 Adrenergic Receptor, a G-coupled protein receptor (GCPR). The alanine at position 187 is highly conserved invertebrates and invertebrates, suggesting functional importance. The mutation is very rare with a frequency of 4.028/100,000 according to the Exome Aggregation Consortium database.
+In Adrb1-A187V, alanine (A) is changed into valine (V) at position 187 of Beta-1 Adrenergic Receptor, a G-coupled protein receptor (GCPR). The alanine at position 187 is highly conserved among invertebrate and mammalian species, suggesting functional importance. The mutation is very rare with a frequency of 4.028/100,000 according to the Exome Aggregation Consortium database.
 
 1. **Mechanism of Action**   
    * **Reduced receptor stability** in β1-adrenergic receptor–expressing neurons.  
@@ -42,7 +42,7 @@ In Adrb1-A187V, alanine (A) is changed into valine (V) at position 187 of Beta-1
    * **Sleep Architecture**  
      1. Mutant mice (Adrb1 \+/m) showed 55 minutes shorter sleep, with 53 minutes less NREM sleep and 7 minute REM sleep on average (N=13).  
      2. Mutant mice showed higher delta power  \- x1.5 normal vs. x1.3 in Wild Type (WT) mice \- at the beginning of light phase, but after the initial period (ZT4 and onwards) delta power was equal or slightly lower than WT mice.   
-     3. ADRB1+ neurons (in both) showed increasing activity before NREM→REM and NREM→WAKE transitions, and decreased activity before WAKE→REM and REM→WAKE transitions.  
+     3. ADRB1+ neurons (in both) showed increasing activity before NREM→REM and NREM→WAKE transitions, and decreased activity before WAKE→NREM and REM→WAKE transitions.
    * **Increased ADRB1+ neuron excitability**  
      1. Adrb1+/m were found to be more excitable. Mutant mice had a significantly lower rheobase current (\~10 pA) compared to wild-type mice (\~25 pA). Furthermore, there was \~10% decrease in number of inhibitory neurons, \~5% decrease in unchanged neurons, and no significant change in activation neurons in mutant mice vs. WT mice when treated with dobutamine and examining fluorescent traces.    
      2. Baseline spontaneous Excitatory Postsynaptic Current (sEPSC) frequency differences between mutant and WT mice were trending but not significant, but treatment with Dobutamine significantly increased sEPSC frequency in mutants but not WT mice.  
@@ -59,7 +59,7 @@ In Adrb1-A187V, alanine (A) is changed into valine (V) at position 187 of Beta-1
 
 #### **NPSR1 (Neuropeptide S Receptor) Mutation[^7]**
 
-Neuropeptide S receptor 1 is a GPCR with ligand neuropeptide S that has reported to modulate arousal and sleep behaviors[^8] [^9].  The mutation changes tyrosine (Y) into histidine (H) at position 206 in the protein sequence (Y206H), between the 4th and 5th transmembrane protein of NPSR1. It is located in one of the highly conserved across vertebrates, suggesting functional importance. The mutation is very rare with a frequency of 4.06x10^-6 in the Genome Aggregation database. 
+Neuropeptide S receptor 1 is a GPCR with ligand neuropeptide S that has reported to modulate arousal and sleep behaviors[^8] [^9].  The mutation changes tyrosine (Y) into histidine (H) at position 206 in the protein sequence (Y206H), in the extracellular domain between transmembrane domains 4 and 5 of NPSR1. It is located in one of the highly conserved extracellular domains across vertebrates, suggesting functional importance. The mutation is very rare with a frequency of 4.06x10^-6 in the Genome Aggregation database.
 
 1. **Mechanism of Action**  
    * Increased sensitivity of NPSR1 receptor leads to hyperactivity of sleep-wake regulating nuclei in Centromedian Thalamic Nucleus (CMT) and Lateral Hypothalamus (LH), and likely more wake-promoting regions.   
@@ -71,7 +71,7 @@ Neuropeptide S receptor 1 is a GPCR with ligand neuropeptide S that has reported
    * Anecdotally, carriers maintained high energy and cognitive function despite reduced sleep.  
 3. **Animal Study**  
    * **Sleep Architecture**  
-     1. Mutant mice (NPsr1-Y026H KI) showed reduced total sleep time of 71 minutes compared to WT mice, across both light and dark phases.  
+     1. Mutant mice (Npsr1-Y206H KI) showed reduced total sleep time of 71 minutes compared to WT mice, across both light and dark phases.
      2. Mutant mice showed significant reduction in NREM sleep during both dark and light phase, but only significant REM sleep reduction in dark phase. They also had fewer episodes of NREM bouts than WT mice (about 50 less, especially pronounced in the dark stage), showing a slightly correlated increase in NREM duration (but not statistically significant). REM bout/episode duration change were not significant[^10].  
    * **Arousal despite sleep pressure**  
      1. As evidenced by NREM delta power and SNIPPs (specific phosphorylated proteins) of EF2 and synapsin-1 levels in mutant mice, which were shown to increase during ZT2 and ZT22, but not at ZT11 when sleep pressure is lowest.   
@@ -107,7 +107,7 @@ DEC2 is a transcription factor that suppresses E-box-mediated transcription and 
    * Sleep patterns were consistent across the lifespan according to subject reports.  
 3. **Animal Study**  
    * **Sleep Architecture**  
-     1. Embryonic DEC2P384R mice sleep 1–2 hours less, showing normal behavioral and cognitive outcomes.  
+     1. DEC2-P385R transgenic mice sleep 1–2 hours less, showing normal behavioral and cognitive outcomes.
      2. Decreased % of NREM/REM sleep in Light phases only, no change in Dark.   
      3. NREM sleep duration significantly reduced (\~75 seconds/episodes in Light, \~30 seconds/episode in Dark), and NREM total episodes significantly increased (\~50 or more per Light), relative to WT mice.   
      4. No significant change in REM sleep duration, but slight decrease in REM sleep total episodes during Light period relative to WT mice.   
