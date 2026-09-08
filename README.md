@@ -123,7 +123,7 @@ DEC2 is a transcription factor that suppresses E-box-mediated transcription and 
 4. **Summary**  
    * Transcriptional-level changes (e.g., orexin elevation) shifts sleep–wake homeostasis, possibly allowing for arousal despite higher sleep pressure.    
 5. **Limitations:**  
-   * **Limited Human Data:** Single family study (n=7) with only two mutation carriers, relying solely on self-reported sleep patterns from structured interviews rather than objective measurements like polysomnography or actigraphy.  
+   * **Limited Human Data:** Table 1 reports sleep schedules for seven family members, including two mutation carriers. Habitual sleep durations were self-reported. One carrier also completed 10 days of sleep logs with concurrent wrist actigraphy, which showed a longer daily active period. Objective activity-rest monitoring was therefore limited to one carrier.[^11]  
    * **Mechanistic Understanding Gaps:** While the mutation's effects on transcriptional repression were demonstrated, the complete pathway from altered DEC2 function to reduced sleep need remains unclear. Furthermore, measurements from animal studies were limited to lateral hypothalamus.  
    * **Translation Challenges**
 
