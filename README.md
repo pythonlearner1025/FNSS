@@ -40,7 +40,7 @@ In Adrb1-A187V, alanine (A) is changed into valine (V) at position 187 of Beta-1
    * Self-reported sleep schedules obtained through structured interviews.  
 3. **Animal Study**  
    * **Sleep Architecture**  
-     1. Mutant mice (Adrb1 \+/m) showed 55 minutes shorter sleep, with 53 minutes less NREM sleep and 7 minute REM sleep on average (N=13).  
+     1. Mutant mice (Adrb1 \+/m) slept about 55 minutes less over 24 hours than WT mice (N=13). During the dark phase, NREM sleep was reduced by about 53 minutes and REM sleep by about 7 minutes relative to WT mice.[^5]
      2. Mutant mice showed higher delta power  \- x1.5 normal vs. x1.3 in Wild Type (WT) mice \- at the beginning of light phase, but after the initial period (ZT4 and onwards) delta power was equal or slightly lower than WT mice.   
      3. ADRB1+ neurons (in both) showed increasing activity before NREM→REM and NREM→WAKE transitions, and decreased activity before WAKE→REM and REM→WAKE transitions.  
    * **Increased ADRB1+ neuron excitability**  
