@@ -137,7 +137,7 @@ Metabotropic glutamate receptor 1 (mGluR1/GRM1) is a GPCR that participates in s
    * **R889W** and **S458A** variants caused reduced Extracellular signal-Regulated Kinase (ERK) activation, leading to reduced sleep (increased signaling in ERK was found to lengthen sleep time).   
 2. **Human Study**  
    * Two unrelated families (K50230 and K07331) identified with GRM1 mutations through whole exome sequencing  
-   * Average actigraphy sleep of two affected individuals from one family (K50230) measured 4.6 hours of sleep and 4.1 hours of sleep over 16 days of recording.   
+   * Two members of family K50230 averaged 4.6 and 4.1 hours of sleep per night over 16 days. The recording period included two weeks of actigraphy and two nights of in-lab polysomnography.
    * Maintenance of Wakefulness Test (MWT) showed the two FNSS individuals did not fall asleep in any nap, suggesting they aren’t sleep deprived    
    * Carriers maintain active lifestyle without apparent negative health consequences  
 3. **Animal Study**:  
