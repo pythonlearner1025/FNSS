@@ -15,7 +15,7 @@ Familial Natural Short Sleep (FNSS) is a rare, genetic, inherited trait that all
 #### **Waste Clearance[^2]**
 
 * **Definition**: Neuron-coordinated clearance of metabolic waste (e.g., beta-amyloid, tau) clearance, primarily during deep NREM sleep.  
-* **Mechanism**: Groups of neurons (up to 34\) were shown to fire in sync causing low-frequency, high-power ionic waves (Na+/K+). Interaction between high concentration of ions and H2O drives is hypothesized to drive bulk Cerebral Spinal Fluid (CSF) flow throughout the brain. Synced firing causes more powerful ionic waves, especially during slow wave sleep which occurs during non Rapid Eye Movement (NREM) sleep. Disruption of synchronized neural firing causes less powerful ionic waves and inhibits transport of metabolic waste out of the brain.  
+* **Mechanism**: Jiang-Xie et al. analyzed 34 hippocampal neuronal units across five mice (Extended Data Fig. 2b). During sleep, synchronized firing generates large, rhythmic ionic waves that help move cerebrospinal fluid (CSF) through the brain. Disrupting neuronal synchrony weakens the waves and impairs waste clearance.
 * **Functional Importance**: Prevents toxic buildup, supporting neuronal health and reducing risks of neurodegenerative pathologies. CSF flow may have other functions besides waste clearance, and the synchronized oscillations may also have other functions.  
 
 The recap is far from exhaustive. A more detailed review of the functions and mechanisms of sleep is presented by Zielinksi, et al[^3]. Readers who want a more concise version should refer to Pecurariu et al [^4].
@@ -65,7 +65,7 @@ Neuropeptide S receptor 1 is a GPCR with ligand neuropeptide S that has reported
    * Increased sensitivity of NPSR1 receptor leads to hyperactivity of sleep-wake regulating nuclei in Centromedian Thalamic Nucleus (CMT) and Lateral Hypothalamus (LH), and likely more wake-promoting regions.   
    * Maintaining arousal despite buildup of high sleep pressure. Sleep pressure is relieved through deeper NREM sleep, characterized by more powerful delta waves and more consolidated episodes.   
 2. **Human Study**  
-   * Family K50226 had two individuals with naturally short sleep duration (5.5 and 4.3 hours per night).  
+   * Two members of family K50226 reported total sleep times of 5.5 and 4.3 hours per 24-hour day (Fig. 1A).
    * Carriers were heterozygous for NPSR1-Y206H mutation.  
    * Sleep phenotype appears to be lifelong without obvious negative health effects  
    * Anecdotally, carriers maintained high energy and cognitive function despite reduced sleep.  
