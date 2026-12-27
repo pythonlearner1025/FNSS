@@ -110,7 +110,7 @@ DEC2 is a transcription factor that suppresses E-box-mediated transcription and 
      1. Embryonic DEC2P384R mice sleep 1–2 hours less, showing normal behavioral and cognitive outcomes.  
      2. Decreased % of NREM/REM sleep in Light phases only, no change in Dark.   
      3. NREM sleep duration significantly reduced (\~75 seconds/episodes in Light, \~30 seconds/episode in Dark), and NREM total episodes significantly increased (\~50 or more per Light), relative to WT mice.   
-     4. No significant change in REM sleep duration, but slight decrease in REM sleep total episodes during Light period relative to WT mice.   
+     4. During the light phase, DEC2 mice spent significantly less time in REM sleep than WT mice. He et al. reported similar mean REM episode durations (63 ± 3 vs. 64 ± 3 seconds) and episode counts (41 ± 5 vs. 53 ± 6) for the two groups (Fig. 2C and 2F)[^11].
      5. Slightly increased average NREM delta power density (uV^2) across light and dark periods, but not in REM.   
    * **Recovery from Sleep Deprivation (6 hours)**  
      1. NREM sleep at Dark1: mutant mice showed only 17.1% increase vs. 71.8% increase in WT mice mice.  
