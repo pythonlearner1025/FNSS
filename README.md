@@ -34,7 +34,7 @@ In Adrb1-A187V, alanine (A) is changed into valine (V) at position 187 of Beta-1
    * The projection from central amygdala to locus coeruleus (LC) is more active, fostering higher baseline arousal.  
    * Enhanced receptor interaction with PSD-95 suggests more active synaptic signaling.   
 2. **Human Study**  
-   * Three affected individuals in the family had an average 2 hour reduction in sleep, out of a family of 8\.   
+   * Seven ADRB1 variant carriers reported an average of 5.7 hours of sleep, compared with 7.9 hours for five noncarriers (Table S1).[^5]
    * Autosomal dominant inheritance pattern observed.  
    * One carrier (\#100784) showed intermediate phenotype (7.5 hours sleep).  
    * Self-reported sleep schedules obtained through structured interviews.  
@@ -49,7 +49,7 @@ In Adrb1-A187V, alanine (A) is changed into valine (V) at position 187 of Beta-1
 4. **Summary**  
    * Lower excitability thresholds and lower number of inhibitory ADRB1+ cells in Dorsal Pons (an arousal center) shifts Excitatory/Inhibitory balance to greater excitation in mutants, increasing arousal and wake time. Enhanced synaptic scaling or more powerful delta waves might explain restorative sleep despite reduced time.  
 5. **Limitations**  
-   * **Limited Human Data:** Single small family (n=8) with self-reported sleep data rather than objective measurements. Also, no validation in other populations or detailed health/cognitive assessments of carriers.   
+   * **Limited Human Data:** The family study compared 12 self-reported sleep schedules (Table S1).[^5] It did not report validation in other populations or detailed health or cognitive assessments of carriers.
    * **Mechanistic Gaps:** Complex interaction between excitatory/inhibitory circuits not fully mapped. Also, unclear how reduced receptor stability leads to selective loss of inhibitory function.   
    * **Translational Challenges:** Fundamental differences in sleep architecture between mice (polyphasic) and humans (consolidated) make direct translation of findings challenging. For example, mouse phenotype was much weaker than human (55min vs 2h less sleep). 
 
